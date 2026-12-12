@@ -20,8 +20,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">The internet needs new locks. Don't let NSA pick them</div>
-                                <div class="date">9 Dec 2026</div>
+                                <div class="title">GPT-6.3 Astra</div>
+                                <div class="date">11 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -29,8 +29,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Olo – A whole desktop for Linux, in the spirit of BeOS</div>
-                                <div class="date">9 Dec 2026</div>
+                                <div class="title">Cosmopolitan v5.0</div>
+                                <div class="date">11 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -38,17 +38,17 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation</div>
+                                <div class="title">Portable Markdown – A PDF Alternative</div>
+                                <div class="date">11 Dec 2026</div>
+                            </div>
+                        </div>
+                        <div class="field rss">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
+                            </svg>
+                            <div class="infos">
+                                <div class="title">Show HN: I built a retro game console for my kids</div>
                                 <div class="date">10 Dec 2026</div>
-                            </div>
-                        </div>
-                        <div class="field rss">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
-                            </svg>
-                            <div class="infos">
-                                <div class="title">After Oakland installed classroom air purifiers, kids missed less school</div>
-                                <div class="date">9 Dec 2026</div>
                             </div>
                         </div>
                     </section>
